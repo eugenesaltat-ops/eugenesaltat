@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me</title>
+  <link rel="stylesheet" href="MAIN.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar section-content">
+    <a href="index.html" class="nav-logo">
+      <h2 class="logo-text">Eugene</h2>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="MAIN.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+      <li class="nav-item"><a href="achieve.html" class="nav-link">My Achievements</a></li>
+      <li class="nav-item"><a href="activities.html" class="nav-link active">My Activities</a></li>
+      <li class="nav-item"><a href="math.html" class="nav-link">Music</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="section-content" style="margin-top:120px;">
+  <h1>Activities I have done so far</h1>
+  <p>
+    
+  </p>
+</main>
+
+<script>
+  // Select all internal links
+  const links = document.querySelectorAll('a.nav-link');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // Stop default immediate navigation
+
+      const href = this.getAttribute('href'); // Get the link target
+
+      document.body.classList.add('fade-out'); // Start fade-out
+
+      // Wait for the fade-out duration, then navigate
+      setTimeout(() => {
+        window.location.href = href;
+      }, 500); // 500ms = same as CSS transition
+    });
+  });

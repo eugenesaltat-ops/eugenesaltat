@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everything about me!</title>
+  <link rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link rel="stylesheet" , href="MAIN.css">
+  </head>
+  
+<body>
+  <header>
+  <nav class = "navbar section-content">
+    <a href = "#" class = "nav-logo">
+    <h2 class = "logo-text"> Eugene</h2>
+    </a>
+  <ul class="nav-menu">
+    <button id="menu-close-button" class="fa solid fa-times"></button>
+    <li class="nav-item">
+      <a href="MAIN.html" class="nav-link active">Home</a>
+    </li>
+    <li class="nav-item">
+      <a href="about.html" class="nav-link">About</a>
+    </li>
+    <li class="nav-item">
+      <a href="achieve.html" class="nav-link">My achievements</a>
+    </li>
+    <li class="nav-item">
+      <a href="activities.html" class="nav-link">My Activities</a>
+    </li>
+    <li class="nav-item">
+      <a href="math.html" class="nav-link">Music</a>
+    </li>
+  </ul>
+  
+  <button id="menu-open-button" class="fas fa-bars"></button>
+  </nav>
+  </header>
+  
+  <main>
+    <section class= "hero-section">
+      <div class="section-content">
+        <div class="hero-details">
+          <h2 class="title">Hi I am, Eugene Saltat</h2>
+          <h3 class="subtitle"> Music can make everything calm </h3>
+          <p class="description"> A boy who loves music and poetries and enjoy every beat of his life </p>
+          <div class="buttons">
+            <a href="#" class="button who"> Who am I?</a>
+          
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="MAINPIC.png" alt="hero" class="hero-image"
+          </div>
+        </div>
+      </div>
+      <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAG_C0TPXIM/ZXEQ85nQrgAggJ8hTHPG3w/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG_C0TPXIM&#x2F;ZXEQ85nQrgAggJ8hTHPG3w&#x2F;view?utm_content=DAG_C0TPXIM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Home </a> by Eugene Saltat
+    </section>
+  </main>
+  <script>
+  // Select all internal links
+  const links = document.querySelectorAll('a.nav-link');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // Stop default immediate navigation
+
+      const href = this.getAttribute('href'); // Get the link target
+
+      document.body.classList.add('fade-out'); // Start fade-out
+
+      // Wait for the fade-out duration, then navigate
+      setTimeout(() => {
+        window.location.href = href;
+      }, 500); // 500ms = same as CSS transition
+    });
+  });
+</script>
+
+  
+</body>

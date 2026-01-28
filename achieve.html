@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me</title>
+  <link rel="stylesheet" href="MAIN.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar section-content">
+    <a href="index.html" class="nav-logo">
+      <h2 class="logo-text">Eugene</h2>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="MAIN.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+      <li class="nav-item"><a href="achieve.html" class="nav-link active">My Achievements</a></li>
+      <li class="nav-item"><a href="activities.html" class="nav-link">My Activities</a></li>
+      <li class="nav-item"><a href="math.html" class="nav-link">Music</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="section-content" style="margin-top:120px;">
+  <section class="achievements-section">
+  <div class="section-content">
+    <h1>My Achievements This First Semester</h1>
+    <h4>With High Honor 97%  </h4>
+
+    <div class="achievements-grid">
+      <div class="achievement-card gold">
+        <i class="fa-solid fa-medal"></i>
+        <h3>First Quarter</h3>
+        <p>With High Honors 95% 
+           Gawad Ulirang Sabnahisian Award</p>
+      </div>
+
+      <div class="achievement-card gold">
+        <i class="fa-solid fa-medal"></i>
+        <h3>Second Quarter</h3>
+        <p>With Highest Honors 98% </p>
+      </div>
+
+      <
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  // Select all internal links
+  const links = document.querySelectorAll('a.nav-link');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // Stop default immediate navigation
+
+      const href = this.getAttribute('href'); // Get the link target
+
+      document.body.classList.add('fade-out'); // Start fade-out
+
+      // Wait for the fade-out duration, then navigate
+      setTimeout(() => {
+        window.location.href = href;
+      }, 500); // 500ms = same as CSS transition
+    });
+  });
+</script>
